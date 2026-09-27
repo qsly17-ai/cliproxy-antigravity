@@ -1,0 +1,13 @@
+services:
+  cpa:
+    image: eceasy/cli-proxy-api:v7.3.17
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8317:8317"
+    volumes:
+      - ./config.yaml:/CLIProxyAPI/config.yaml
+      - ./plugins:/CLIProxyAPI/plugins
+      - ./bin:/CLIProxyAPI/bin:ro
+      - ./auths:/root/.cli-proxy-api
+      - ./agy-pool:/CLIProxyAPI/agy-pool
+      - ./logs:/CLIProxyAPI/logs

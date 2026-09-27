@@ -1,0 +1,36 @@
+# Go build outputs
+*.so
+*.dylib
+*.dll
+*.h
+*.a
+*.o
+*.exe
+
+# Test/build artifacts
+coverage.out
+coverage.html
+dist/
+bin/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local config
+.env
+.env.*
+
+# Deployment state and credentials (examples/ remains versioned)
+deploy/
+agy-pool/
+auths/
+logs/
+config.yaml
+*oauth-token*
+*.db
+*.db-wal
+*.db-shm
+__pycache__/

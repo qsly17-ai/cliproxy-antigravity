@@ -1,0 +1,22 @@
+host: "0.0.0.0"
+port: 8317
+auth-dir: "/root/.cli-proxy-api"
+api-keys:
+  - "REPLACE_API_KEY"
+remote-management:
+  allow-remote: true
+  secret-key: "REPLACE_MANAGEMENT_KEY"
+plugins:
+  enabled: true
+  dir: "/CLIProxyAPI/plugins"
+  configs:
+    cliproxy-antigravity:
+      enabled: true
+      binary_path: "/CLIProxyAPI/bin/agy"
+      pool_root: "/CLIProxyAPI/agy-pool"
+      system_prompt_file: "/CLIProxyAPI/agy-pool/prompt.txt"
+      max_parallel: 2
+      print_timeout: "30m"
+      dangerously_skip_permissions: false
+      sandbox: false
+      reasoning_effort: "high"
