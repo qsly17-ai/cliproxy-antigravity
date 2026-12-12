@@ -2,6 +2,8 @@
 
 [中文实现与部署说明](docs/实现与部署说明.md)
 
+[技术笔记：SillyTavern 如何用同一个模型列表接入 Antigravity Writer](docs/sillytavern-agy-writer.md) · 这是在酒馆内分流的独立实验，本仓库的 CPA 插件不包含该功能。
+
 This is a source distribution derived from [adeebahmad01/cliproxy-antigravity](https://github.com/adeebahmad01/cliproxy-antigravity), preserving its MIT license. It adds CPA native authentication files, isolated account homes, quota-provider integration, and custom-agent prompt replacement. It is not an official Google or CLIProxyAPI project.
 
 ## Scope
